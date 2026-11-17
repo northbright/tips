@@ -27,3 +27,4 @@ This repository contains tips for life.
 * [App](app/README.md)
 * [投资](investing/README.md)
 * [物业](property-management/README.md)
+* [Music(音乐)](music/README.md)
